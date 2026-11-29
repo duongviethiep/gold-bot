@@ -34,30 +34,7 @@
     ]
   },
   "multi_mode": {
-    "open_trades": [
-      {
-        "status": "ACTIVE",
-        "pending_hours": 0,
-        "time": "2026-11-27 20:01:15",
-        "created_ts": 1795809675,
-        "atr": 18.95,
-        "atr_source": "ATR14",
-        "atr_proxy": 28.1,
-        "adx": 27.1,
-        "rsi": 60.0,
-        "regime": "TREND_UP",
-        "with_trend": true,
-        "session": "NY",
-        "direction": "BUY",
-        "entry": 3646.97,
-        "sl": 3618.55,
-        "tp": 3684.87,
-        "filled_ts": 1795809921,
-        "filled_time": "2026-11-27 20:05:21",
-        "mfe": 25.85,
-        "mae": 7.82
-      }
-    ],
+    "open_trades": [],
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -84,6 +61,32 @@
         "closed_time": "2026-11-29 23:13:17",
         "outcome": "HIT_TP",
         "pnl": 35.12
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-11-27 20:01:15",
+        "created_ts": 1795809675,
+        "atr": 18.95,
+        "atr_source": "ATR14",
+        "atr_proxy": 28.1,
+        "adx": 27.1,
+        "rsi": 60.0,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "NY",
+        "direction": "BUY",
+        "entry": 3646.97,
+        "sl": 3618.55,
+        "tp": 3684.87,
+        "filled_ts": 1795809921,
+        "filled_time": "2026-11-27 20:05:21",
+        "mfe": 40.19,
+        "mae": 7.82,
+        "closed_ts": 1795994728,
+        "closed_time": "2026-11-29 23:25:28",
+        "outcome": "HIT_TP",
+        "pnl": 37.9
       }
     ]
   },
