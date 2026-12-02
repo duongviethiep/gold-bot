@@ -525,7 +525,11 @@ def flush_signals():
       C|id|ts            (hủy lệnh chờ có id này)
     Giữ lại bản ghi trong SIGNAL_KEEP_HOURS giờ gần nhất.
     """
-    if not EXPORT_SIGNALS or not _SIGNAL_BUFFER:
+    if not EXPORT_SIGNALS:
+        return
+    # Chưa có tín hiệu mới: chỉ tạo file (chỉ có dòng header) nếu nó chưa tồn tại,
+    # để EA tải về không bị lỗi 404 trong lúc chờ tín hiệu đầu tiên.
+    if not _SIGNAL_BUFFER and os.path.exists(SIGNALS_FILE):
         return
     try:
         now = int(time.time())
