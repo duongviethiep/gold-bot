@@ -34,6 +34,12 @@ MIN_CANDLE_AGE = 8              # Bỏ qua nến vừa mở dưới 8 giây (d�
 MULTI_MIN_GAP_ATR = 0.5         # Multi Mode: không mở thêm lệnh cùng hướng nếu Entry cách lệnh đang mở < 0.5 ATR
 NOTIFY_EVENTS = os.getenv("NOTIFY_EVENTS", "1") != "0"   # Gửi thông báo khi lệnh khớp / chạm TP / chạm SL / bị hủy
 
+# --- Xuất tín hiệu cho EA trên MT5 ---
+SIGNALS_FILE = "signals.txt"
+EXPORT_SIGNALS = os.getenv("EXPORT_SIGNALS", "1") != "0"
+SIGNAL_KEEP_HOURS = 48
+_SIGNAL_BUFFER = []      # (loại, id, dòng) chờ ghi, chỉ ghi khi lưu trạng thái
+
 # --- Bộ lọc rủi ro ---
 TREND_FILTER = os.getenv("TREND_FILTER", "1") != "0"   # Chỉ vào lệnh THUẬN xu hướng EMA20/EMA50 (bỏ 2 nhánh đánh ngược xu hướng)
 NO_HEDGE = os.getenv("NO_HEDGE", "1") != "0"           # Multi Mode: không giữ BUY và SELL cùng lúc
@@ -473,6 +479,79 @@ def generate_technical_assessment(data):
 # ==============================================================================
 # LƯU / TẢI NHẬT KÝ LỆNH
 # ==============================================================================
+def _safe_int(x):
+    try:
+        return int(x)
+    except (ValueError, TypeError):
+        return 0
+
+
+def signal_id(trade, mode_key):
+    created = trade.get("created_ts") or utc_str_to_ts(trade.get("time")) or 0
+    return f"{created}_{trade.get('direction', '')}_{mode_key}"
+
+
+def signal_export_new(mode_key, trade):
+    """Xếp tín hiệu mới cho EA. Single: lệnh chờ sống 1 giờ; Multi: MAX_PENDING_HOURS giờ."""
+    if not EXPORT_SIGNALS:
+        return
+    created = trade.get("created_ts") or utc_str_to_ts(trade.get("time"))
+    if not created:
+        return
+    ttl_hours = 1 if mode_key == "single" else MAX_PENDING_HOURS
+    sid = signal_id(trade, mode_key)
+    fields = [
+        "S", sid, mode_key, str(trade["direction"]),
+        f"{trade['entry']:.2f}", f"{trade['sl']:.2f}", f"{trade['tp']:.2f}",
+        str(created), str(created + ttl_hours * 3600),
+        f"{trade.get('atr', 0.0):.2f}", str(trade.get("regime", "")), str(trade.get("session", "")),
+    ]
+    _SIGNAL_BUFFER.append(("S", sid, "|".join(fields)))
+
+
+def signal_export_cancel(mode_key, trade):
+    """Yêu cầu EA hủy lệnh chờ tương ứng (bị thay thế, hết hạn, giá chạy tới TP khi chưa khớp)."""
+    if not EXPORT_SIGNALS:
+        return
+    sid = signal_id(trade, mode_key)
+    _SIGNAL_BUFFER.append(("C", sid, f"C|{sid}|{int(time.time())}"))
+
+
+def flush_signals():
+    """
+    Ghi signals.txt cho EA. Định dạng (mỗi dòng một bản ghi, ngăn cách bằng |):
+      V1|<updated_ts>
+      S|id|mode|direction|entry|sl|tp|created_ts|expire_ts|atr|regime|session
+      C|id|ts            (hủy lệnh chờ có id này)
+    Giữ lại bản ghi trong SIGNAL_KEEP_HOURS giờ gần nhất.
+    """
+    if not EXPORT_SIGNALS or not _SIGNAL_BUFFER:
+        return
+    try:
+        now = int(time.time())
+        cutoff = now - SIGNAL_KEEP_HOURS * 3600
+        entries = {}
+        if os.path.exists(SIGNALS_FILE):
+            with open(SIGNALS_FILE, encoding="utf-8") as f:
+                for ln in f:
+                    parts = ln.strip().split("|")
+                    if parts[0] == "S" and len(parts) >= 9 and _safe_int(parts[7]) > cutoff:
+                        entries[("S", parts[1])] = ln.strip()
+                    elif parts[0] == "C" and len(parts) >= 3 and _safe_int(parts[2]) > cutoff:
+                        entries[("C", parts[1])] = ln.strip()
+        for typ, sid, line in _SIGNAL_BUFFER:
+            entries[(typ, sid)] = line
+        lines = [f"V1|{now}"] + list(entries.values())
+        tmp = SIGNALS_FILE + ".tmp"
+        with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+            f.write("\n".join(lines) + "\n")
+        os.replace(tmp, SIGNALS_FILE)
+        print(f"Đã ghi {len(_SIGNAL_BUFFER)} bản ghi vào {SIGNALS_FILE}")
+        _SIGNAL_BUFFER.clear()
+    except Exception as e:
+        print(f"Lỗi khi ghi {SIGNALS_FILE}: {e}")
+
+
 def _default_counters():
     return {"hours_scanned": 0, "signals": 0, "choppy_skips": 0, "counter_trend_skips": 0,
             "hedge_skipped": 0, "superseded": 0, "gap_skipped": 0}
@@ -508,6 +587,7 @@ def load_trades():
 
 def save_trades(trades):
     flush_journal()
+    flush_signals()
     try:
         with open(TRADES_FILE, "w") as f:
             json.dump(trades, f, indent=2)
@@ -700,6 +780,8 @@ def evaluate_trades(trades, candles, now_ts):
     for ev in events:
         if ev["kind"] in ("HIT_TP", "HIT_SL", "MISSED_TP", "CANCELLED"):
             journal_record(ev["mode"], ev["trade"], ev["kind"])
+        if ev["kind"] in ("MISSED_TP", "CANCELLED"):
+            signal_export_cancel("single" if ev["mode"] == "Đơn lệnh" else "multi", ev["trade"])
 
     return events
 
@@ -740,9 +822,11 @@ def new_hour_step(trades, new_signal, slot_key, skip_reason=None):
     curr = single.get("current_trade")
     if isinstance(curr, dict) and curr.get("status") == "PENDING":
         journal_record("single", curr, "EXPIRED")
+        signal_export_cancel("single", curr)
         single["current_trade"] = None
     if single.get("current_trade") is None and new_signal:
         single["current_trade"] = copy.deepcopy(new_signal)
+        signal_export_new("single", new_signal)
 
     multi = trades["multi_mode"]
     kept = []
@@ -751,6 +835,7 @@ def new_hour_step(trades, new_signal, slot_key, skip_reason=None):
             t["pending_hours"] = t.get("pending_hours", 0) + 1
             if t["pending_hours"] >= MAX_PENDING_HOURS:
                 journal_record("multi", t, "EXPIRED")
+                signal_export_cancel("multi", t)
                 continue
         kept.append(t)
     multi["open_trades"] = kept
@@ -765,12 +850,14 @@ def new_hour_step(trades, new_signal, slot_key, skip_reason=None):
         elif opposite:
             for t in opposite:  # Chỉ còn lệnh chờ ngược chiều -> tín hiệu mới thay thế
                 journal_record("multi", t, "SUPERSEDED")
+                signal_export_cancel("multi", t)
             counters["superseded"] = counters.get("superseded", 0) + len(opposite)
             multi["open_trades"] = [t for t in multi["open_trades"] if t not in opposite]
 
     if new_signal and not blocked:
         if not _too_close_to_existing(multi["open_trades"], new_signal):
             multi["open_trades"].append(copy.deepcopy(new_signal))
+            signal_export_new("multi", new_signal)
         else:
             counters["gap_skipped"] = counters.get("gap_skipped", 0) + 1
 
@@ -886,7 +973,7 @@ def format_active_trade_item(idx, t, current_price, now_str=None):
     return (
         f"{idx}. {icon} {direction} · {_levels(t)}\n"
         f"   ↳ {' · '.join(parts)}\n"
-        f"   ↳ P&L {fmt_usd(fpnl)} ({fmt_r(_r_of(fpnl, t))})"
+        f"   ↳ P&L {fmt_usd(fpnl)} ({fmt_r(_r_of(fpnl, t))}) · Cách SL {to_sl:.2f} · Cách TP {to_tp:.2f}"
     )
 
 
