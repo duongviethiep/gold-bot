@@ -1,25 +1,25 @@
 {
   "date": "2026-12-02",
-  "last_signal_slot": "2026-12-03 10",
+  "last_signal_slot": "2026-12-03 11",
   "last_summary_date": "2026-12-02",
   "single_mode": {
     "current_trade": {
       "status": "PENDING",
       "pending_hours": 0,
-      "time": "2026-12-03 10:01:16",
-      "created_ts": 1796292076,
-      "atr": 21.67,
+      "time": "2026-12-03 11:01:14",
+      "created_ts": 1796295674,
+      "atr": 22.56,
       "atr_source": "ATR14",
-      "atr_proxy": 17.04,
-      "adx": 32.0,
-      "rsi": 65.8,
+      "atr_proxy": 25.58,
+      "adx": 34.3,
+      "rsi": 68.1,
       "regime": "TREND_UP",
       "with_trend": true,
       "session": "LONDON",
       "direction": "BUY",
-      "entry": 3700.43,
-      "sl": 3667.92,
-      "tp": 3743.77
+      "entry": 3720.85,
+      "sl": 3687.01,
+      "tp": 3765.97
     },
     "closed_trades": [
       {
@@ -80,7 +80,7 @@
     "open_trades": [
       {
         "status": "PENDING",
-        "pending_hours": 0,
+        "pending_hours": 1,
         "time": "2026-12-03 10:01:16",
         "created_ts": 1796292076,
         "atr": 21.67,
@@ -95,6 +95,24 @@
         "entry": 3700.43,
         "sl": 3667.92,
         "tp": 3743.77
+      },
+      {
+        "status": "PENDING",
+        "pending_hours": 0,
+        "time": "2026-12-03 11:01:14",
+        "created_ts": 1796295674,
+        "atr": 22.56,
+        "atr_source": "ATR14",
+        "atr_proxy": 25.58,
+        "adx": 34.3,
+        "rsi": 68.1,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "LONDON",
+        "direction": "BUY",
+        "entry": 3720.85,
+        "sl": 3687.01,
+        "tp": 3765.97
       }
     ],
     "closed_trades": [
@@ -205,8 +223,8 @@
     ]
   },
   "counters": {
-    "hours_scanned": 668,
-    "signals": 376,
+    "hours_scanned": 669,
+    "signals": 377,
     "choppy_skips": 139,
     "counter_trend_skips": 153,
     "hedge_skipped": 10,
