@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "last_signal_slot": "2026-12-03 12",
+  "last_signal_slot": "2026-12-03 13",
   "last_summary_date": "2026-12-02",
   "single_mode": {
     "current_trade": {
@@ -22,7 +22,7 @@
       "tp": 3765.97,
       "filled_ts": 1796297898,
       "filled_time": "2026-12-03 11:38:18",
-      "mfe": 16.68,
+      "mfe": 40.9,
       "mae": 0.0
     },
     "closed_trades": [
@@ -101,8 +101,26 @@
         "tp": 3765.97,
         "filled_ts": 1796297898,
         "filled_time": "2026-12-03 11:38:18",
-        "mfe": 16.68,
+        "mfe": 40.9,
         "mae": 0.0
+      },
+      {
+        "status": "PENDING",
+        "pending_hours": 0,
+        "time": "2026-12-03 13:01:17",
+        "created_ts": 1796302877,
+        "atr": 23.55,
+        "atr_source": "ATR14",
+        "atr_proxy": 36.06,
+        "adx": 38.3,
+        "rsi": 73.0,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "BUY",
+        "entry": 3744.92,
+        "sl": 3709.59,
+        "tp": 3792.02
       }
     ],
     "closed_trades": [
@@ -213,8 +231,8 @@
     ]
   },
   "counters": {
-    "hours_scanned": 670,
-    "signals": 378,
+    "hours_scanned": 671,
+    "signals": 379,
     "choppy_skips": 139,
     "counter_trend_skips": 153,
     "hedge_skipped": 10,
