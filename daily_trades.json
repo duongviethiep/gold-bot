@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "last_signal_slot": "2026-12-03 16",
+  "last_signal_slot": "2026-12-03 17",
   "last_summary_date": "2026-12-02",
   "single_mode": {
     "current_trade": {
@@ -129,6 +129,24 @@
         "filled_time": "2026-12-03 14:01:16",
         "mfe": 22.27,
         "mae": 9.52
+      },
+      {
+        "status": "PENDING",
+        "pending_hours": 0,
+        "time": "2026-12-03 17:01:33",
+        "created_ts": 1796317293,
+        "atr": 24.18,
+        "atr_source": "ATR14",
+        "atr_proxy": 43.18,
+        "adx": 40.9,
+        "rsi": 64.7,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "NY",
+        "direction": "BUY",
+        "entry": 3731.72,
+        "sl": 3695.45,
+        "tp": 3780.08
       }
     ],
     "closed_trades": [
@@ -265,8 +283,8 @@
     ]
   },
   "counters": {
-    "hours_scanned": 674,
-    "signals": 382,
+    "hours_scanned": 675,
+    "signals": 383,
     "choppy_skips": 139,
     "counter_trend_skips": 153,
     "hedge_skipped": 10,
