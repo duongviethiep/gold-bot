@@ -22,7 +22,7 @@
       "tp": 3688.08,
       "filled_ts": 1796220678,
       "filled_time": "2026-12-02 14:11:18",
-      "mfe": 13.07,
+      "mfe": 25.92,
       "mae": 12.4
     },
     "closed_trades": []
@@ -48,11 +48,13 @@
         "tp": 3688.08,
         "filled_ts": 1796220678,
         "filled_time": "2026-12-02 14:11:18",
-        "mfe": 13.07,
+        "mfe": 25.92,
         "mae": 12.4
-      },
+      }
+    ],
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-02 16:01:17",
         "created_ts": 1796227277,
@@ -70,11 +72,14 @@
         "tp": 3677.7,
         "filled_ts": 1796228719,
         "filled_time": "2026-12-02 16:25:19",
-        "mfe": 24.11,
-        "mae": 1.36
+        "mfe": 36.96,
+        "mae": 1.36,
+        "closed_ts": 1796266459,
+        "closed_time": "2026-12-03 02:54:19",
+        "outcome": "HIT_TP",
+        "pnl": 35.58
       }
-    ],
-    "closed_trades": []
+    ]
   },
   "counters": {
     "hours_scanned": 660,
