@@ -121,7 +121,7 @@
         "tp": 3776.97
       },
       {
-        "status": "PENDING",
+        "status": "ACTIVE",
         "pending_hours": 1,
         "time": "2026-12-04 17:01:17",
         "created_ts": 1796403677,
@@ -136,7 +136,9 @@
         "direction": "BUY",
         "entry": 3758.52,
         "sl": 3722.55,
-        "tp": 3806.48
+        "tp": 3806.48,
+        "filled_ts": 1796407460,
+        "filled_time": "2026-12-04 18:04:20"
       }
     ],
     "closed_trades": [
