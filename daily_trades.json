@@ -1,25 +1,25 @@
 {
   "date": "2026-12-03",
-  "last_signal_slot": "2026-12-04 14",
+  "last_signal_slot": "2026-12-04 15",
   "last_summary_date": "2026-12-03",
   "single_mode": {
     "current_trade": {
       "status": "PENDING",
       "pending_hours": 0,
-      "time": "2026-12-04 14:01:14",
-      "created_ts": 1796392874,
-      "atr": 22.71,
+      "time": "2026-12-04 15:01:16",
+      "created_ts": 1796396476,
+      "atr": 23.13,
       "atr_source": "ATR14",
-      "atr_proxy": 43.34,
-      "adx": 26.1,
-      "rsi": 57.6,
+      "atr_proxy": 42.04,
+      "adx": 27.0,
+      "rsi": 60.6,
       "regime": "TREND_UP",
       "with_trend": true,
       "session": "OVERLAP",
       "direction": "BUY",
-      "entry": 3702.27,
-      "sl": 3668.21,
-      "tp": 3747.69
+      "entry": 3716.61,
+      "sl": 3681.91,
+      "tp": 3762.87
     },
     "closed_trades": [
       {
@@ -78,7 +78,7 @@
     "open_trades": [
       {
         "status": "PENDING",
-        "pending_hours": 0,
+        "pending_hours": 1,
         "time": "2026-12-04 14:01:14",
         "created_ts": 1796392874,
         "atr": 22.71,
@@ -93,6 +93,24 @@
         "entry": 3702.27,
         "sl": 3668.21,
         "tp": 3747.69
+      },
+      {
+        "status": "PENDING",
+        "pending_hours": 0,
+        "time": "2026-12-04 15:01:16",
+        "created_ts": 1796396476,
+        "atr": 23.13,
+        "atr_source": "ATR14",
+        "atr_proxy": 42.04,
+        "adx": 27.0,
+        "rsi": 60.6,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "BUY",
+        "entry": 3716.61,
+        "sl": 3681.91,
+        "tp": 3762.87
       }
     ],
     "closed_trades": [
@@ -175,8 +193,8 @@
     ]
   },
   "counters": {
-    "hours_scanned": 695,
-    "signals": 393,
+    "hours_scanned": 696,
+    "signals": 394,
     "choppy_skips": 139,
     "counter_trend_skips": 163,
     "hedge_skipped": 10,
