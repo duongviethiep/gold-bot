@@ -3,28 +3,7 @@
   "last_signal_slot": "2026-12-04 16",
   "last_summary_date": "2026-12-03",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-04 15:01:16",
-      "created_ts": 1796396476,
-      "atr": 23.13,
-      "atr_source": "ATR14",
-      "atr_proxy": 42.04,
-      "adx": 27.0,
-      "rsi": 60.6,
-      "regime": "TREND_UP",
-      "with_trend": true,
-      "session": "OVERLAP",
-      "direction": "BUY",
-      "entry": 3716.61,
-      "sl": 3681.91,
-      "tp": 3762.87,
-      "filled_ts": 1796397856,
-      "filled_time": "2026-12-04 15:24:16",
-      "mfe": 33.06,
-      "mae": 0.0
-    },
+    "current_trade": null,
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -75,13 +54,9 @@
         "closed_time": "2026-12-04 13:31:20",
         "outcome": "HIT_SL",
         "pnl": -27.8
-      }
-    ]
-  },
-  "multi_mode": {
-    "open_trades": [
+      },
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-04 15:01:16",
         "created_ts": 1796396476,
@@ -99,9 +74,17 @@
         "tp": 3762.87,
         "filled_ts": 1796397856,
         "filled_time": "2026-12-04 15:24:16",
-        "mfe": 33.06,
-        "mae": 0.0
-      },
+        "mfe": 49.81,
+        "mae": 0.0,
+        "closed_ts": 1796403026,
+        "closed_time": "2026-12-04 16:50:26",
+        "outcome": "HIT_TP",
+        "pnl": 46.26
+      }
+    ]
+  },
+  "multi_mode": {
+    "open_trades": [
       {
         "status": "PENDING",
         "pending_hours": 0,
@@ -197,6 +180,32 @@
         "closed_time": "2026-12-04 13:31:20",
         "outcome": "HIT_SL",
         "pnl": -27.8
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-04 15:01:16",
+        "created_ts": 1796396476,
+        "atr": 23.13,
+        "atr_source": "ATR14",
+        "atr_proxy": 42.04,
+        "adx": 27.0,
+        "rsi": 60.6,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "BUY",
+        "entry": 3716.61,
+        "sl": 3681.91,
+        "tp": 3762.87,
+        "filled_ts": 1796397856,
+        "filled_time": "2026-12-04 15:24:16",
+        "mfe": 49.81,
+        "mae": 0.0,
+        "closed_ts": 1796403026,
+        "closed_time": "2026-12-04 16:50:26",
+        "outcome": "HIT_TP",
+        "pnl": 46.26
       }
     ]
   },
