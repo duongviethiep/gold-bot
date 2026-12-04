@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "last_signal_slot": "2026-12-04 02",
+  "last_signal_slot": "2026-12-04 03",
   "last_summary_date": "2026-12-03",
   "single_mode": {
     "current_trade": null,
@@ -55,7 +55,7 @@
         "filled_ts": 1796350037,
         "filled_time": "2026-12-04 02:07:17",
         "mfe": 1.08,
-        "mae": 26.16
+        "mae": 30.24
       }
     ],
     "closed_trades": [
@@ -88,10 +88,10 @@
     ]
   },
   "counters": {
-    "hours_scanned": 683,
+    "hours_scanned": 684,
     "signals": 391,
     "choppy_skips": 139,
-    "counter_trend_skips": 153,
+    "counter_trend_skips": 154,
     "hedge_skipped": 10,
     "superseded": 0,
     "gap_skipped": 256
