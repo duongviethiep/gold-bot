@@ -3,24 +3,7 @@
   "last_signal_slot": "2026-12-04 13",
   "last_summary_date": "2026-12-03",
   "single_mode": {
-    "current_trade": {
-      "status": "PENDING",
-      "pending_hours": 0,
-      "time": "2026-12-04 13:01:16",
-      "created_ts": 1796389276,
-      "atr": 18.53,
-      "atr_source": "ATR14",
-      "atr_proxy": 46.19,
-      "adx": 25.9,
-      "rsi": 38.0,
-      "regime": "TREND_DOWN",
-      "with_trend": true,
-      "session": "OVERLAP",
-      "direction": "SELL",
-      "entry": 3651.69,
-      "sl": 3679.49,
-      "tp": 3614.63
-    },
+    "current_trade": null,
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -47,13 +30,9 @@
         "closed_time": "2026-12-04 03:00:35",
         "outcome": "HIT_SL",
         "pnl": -35.34
-      }
-    ]
-  },
-  "multi_mode": {
-    "open_trades": [
+      },
       {
-        "status": "PENDING",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-04 13:01:16",
         "created_ts": 1796389276,
@@ -68,9 +47,18 @@
         "direction": "SELL",
         "entry": 3651.69,
         "sl": 3679.49,
-        "tp": 3614.63
+        "tp": 3614.63,
+        "filled_ts": 1796391080,
+        "filled_time": "2026-12-04 13:31:20",
+        "closed_ts": 1796391080,
+        "closed_time": "2026-12-04 13:31:20",
+        "outcome": "HIT_SL",
+        "pnl": -27.8
       }
-    ],
+    ]
+  },
+  "multi_mode": {
+    "open_trades": [],
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -123,6 +111,30 @@
         "closed_time": "2026-12-04 03:22:29",
         "outcome": "HIT_SL",
         "pnl": -34.32
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-04 13:01:16",
+        "created_ts": 1796389276,
+        "atr": 18.53,
+        "atr_source": "ATR14",
+        "atr_proxy": 46.19,
+        "adx": 25.9,
+        "rsi": 38.0,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "SELL",
+        "entry": 3651.69,
+        "sl": 3679.49,
+        "tp": 3614.63,
+        "filled_ts": 1796391080,
+        "filled_time": "2026-12-04 13:31:20",
+        "closed_ts": 1796391080,
+        "closed_time": "2026-12-04 13:31:20",
+        "outcome": "HIT_SL",
+        "pnl": -27.8
       }
     ]
   },
