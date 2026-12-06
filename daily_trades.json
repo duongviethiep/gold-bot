@@ -4,7 +4,7 @@
   "last_summary_date": "2026-12-04",
   "single_mode": {
     "current_trade": {
-      "status": "PENDING",
+      "status": "ACTIVE",
       "pending_hours": 0,
       "time": "2026-12-04 22:01:15",
       "created_ts": 1796421675,
@@ -19,7 +19,9 @@
       "direction": "BUY",
       "entry": 3785.86,
       "sl": 3752.14,
-      "tp": 3830.82
+      "tp": 3830.82,
+      "filled_ts": 1796594435,
+      "filled_time": "2026-12-06 22:00:35"
     },
     "closed_trades": []
   },
