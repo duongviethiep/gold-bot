@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "last_signal_slot": "2026-12-07 22",
+  "last_signal_slot": "2026-12-07 23",
   "last_summary_date": "2026-12-07",
   "single_mode": {
     "current_trade": {
@@ -53,7 +53,7 @@
       },
       {
         "status": "PENDING",
-        "pending_hours": 1,
+        "pending_hours": 2,
         "time": "2026-12-07 21:01:17",
         "created_ts": 1796677277,
         "atr": 18.74,
@@ -73,12 +73,12 @@
     "closed_trades": []
   },
   "counters": {
-    "hours_scanned": 728,
-    "signals": 420,
+    "hours_scanned": 729,
+    "signals": 421,
     "choppy_skips": 139,
     "counter_trend_skips": 169,
     "hedge_skipped": 10,
     "superseded": 0,
-    "gap_skipped": 274
+    "gap_skipped": 275
   }
 }
