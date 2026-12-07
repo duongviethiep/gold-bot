@@ -48,7 +48,7 @@
         "tp": 3823.84,
         "filled_ts": 1796605940,
         "filled_time": "2026-12-07 01:12:20",
-        "mfe": 0.0,
+        "mfe": 5.87,
         "mae": 28.1
       },
       {
@@ -70,26 +70,8 @@
         "tp": 3808.97,
         "filled_ts": 1796622023,
         "filled_time": "2026-12-07 05:40:23",
-        "mfe": 15.12,
+        "mfe": 26.44,
         "mae": 7.53
-      },
-      {
-        "status": "PENDING",
-        "pending_hours": 2,
-        "time": "2026-12-07 06:01:21",
-        "created_ts": 1796623281,
-        "atr": 21.18,
-        "atr_source": "ATR14",
-        "atr_proxy": 47.31,
-        "adx": 32.0,
-        "rsi": 53.4,
-        "regime": "TREND_UP",
-        "with_trend": true,
-        "session": "ASIA",
-        "direction": "BUY",
-        "entry": 3744.83,
-        "sl": 3713.06,
-        "tp": 3787.19
       }
     ],
     "closed_trades": [
