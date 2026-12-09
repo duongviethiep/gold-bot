@@ -23,7 +23,7 @@
       "filled_ts": 1796656757,
       "filled_time": "2026-12-07 15:19:17",
       "mfe": 20.46,
-      "mae": 26.91
+      "mae": 30.82
     },
     "closed_trades": []
   },
@@ -49,10 +49,12 @@
         "filled_ts": 1796622023,
         "filled_time": "2026-12-07 05:40:23",
         "mfe": 34.72,
-        "mae": 12.65
-      },
+        "mae": 16.56
+      }
+    ],
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 2,
         "time": "2026-12-07 21:01:17",
         "created_ts": 1796677277,
@@ -71,10 +73,13 @@
         "filled_ts": 1796686997,
         "filled_time": "2026-12-07 23:43:17",
         "mfe": 15.69,
-        "mae": 21.26
+        "mae": 29.36,
+        "closed_ts": 1796778502,
+        "closed_time": "2026-12-09 01:08:22",
+        "outcome": "HIT_SL",
+        "pnl": -28.11
       }
-    ],
-    "closed_trades": []
+    ]
   },
   "counters": {
     "hours_scanned": 755,
