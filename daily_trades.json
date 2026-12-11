@@ -3,34 +3,10 @@
   "last_signal_slot": "2026-12-11 08",
   "last_summary_date": "2026-12-10",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-11 00:01:28",
-      "created_ts": 1796947288,
-      "atr": 23.5,
-      "atr_source": "ATR14",
-      "atr_proxy": 41.51,
-      "adx": 20.5,
-      "rsi": 26.4,
-      "regime": "TREND_DOWN",
-      "with_trend": true,
-      "session": "ASIA",
-      "direction": "SELL",
-      "entry": 3678.73,
-      "sl": 3713.98,
-      "tp": 3631.73,
-      "filled_ts": 1796950580,
-      "filled_time": "2026-12-11 00:56:20",
-      "mfe": 36.4,
-      "mae": 26.64
-    },
-    "closed_trades": []
-  },
-  "multi_mode": {
-    "open_trades": [
+    "current_trade": null,
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-11 00:01:28",
         "created_ts": 1796947288,
@@ -49,9 +25,16 @@
         "filled_ts": 1796950580,
         "filled_time": "2026-12-11 00:56:20",
         "mfe": 36.4,
-        "mae": 26.64
+        "mae": 35.89,
+        "closed_ts": 1796976556,
+        "closed_time": "2026-12-11 08:09:16",
+        "outcome": "HIT_SL",
+        "pnl": -35.25
       }
-    ],
+    ]
+  },
+  "multi_mode": {
+    "open_trades": [],
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -104,6 +87,32 @@
         "closed_time": "2026-12-11 08:00:37",
         "outcome": "HIT_SL",
         "pnl": -33.42
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-11 00:01:28",
+        "created_ts": 1796947288,
+        "atr": 23.5,
+        "atr_source": "ATR14",
+        "atr_proxy": 41.51,
+        "adx": 20.5,
+        "rsi": 26.4,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "ASIA",
+        "direction": "SELL",
+        "entry": 3678.73,
+        "sl": 3713.98,
+        "tp": 3631.73,
+        "filled_ts": 1796950580,
+        "filled_time": "2026-12-11 00:56:20",
+        "mfe": 36.4,
+        "mae": 35.89,
+        "closed_ts": 1796976556,
+        "closed_time": "2026-12-11 08:09:16",
+        "outcome": "HIT_SL",
+        "pnl": -35.25
       }
     ]
   },
