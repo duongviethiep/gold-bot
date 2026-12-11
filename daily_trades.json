@@ -23,7 +23,7 @@
       "filled_ts": 1796950580,
       "filled_time": "2026-12-11 00:56:20",
       "mfe": 36.4,
-      "mae": 0.0
+      "mae": 10.26
     },
     "closed_trades": []
   },
@@ -49,29 +49,7 @@
         "filled_ts": 1796950580,
         "filled_time": "2026-12-11 00:56:20",
         "mfe": 36.4,
-        "mae": 0.0
-      },
-      {
-        "status": "ACTIVE",
-        "pending_hours": 0,
-        "time": "2026-12-11 03:01:19",
-        "created_ts": 1796958079,
-        "atr": 23.43,
-        "atr_source": "ATR14",
-        "atr_proxy": 47.64,
-        "adx": 25.6,
-        "rsi": 23.7,
-        "regime": "TREND_DOWN",
-        "with_trend": true,
-        "session": "ASIA",
-        "direction": "SELL",
-        "entry": 3653.05,
-        "sl": 3688.19,
-        "tp": 3606.19,
-        "filled_ts": 1796959876,
-        "filled_time": "2026-12-11 03:31:16",
-        "mfe": 8.46,
-        "mae": 14.45
+        "mae": 10.26
       },
       {
         "status": "ACTIVE",
@@ -92,11 +70,38 @@
         "tp": 3621.5,
         "filled_ts": 1796971525,
         "filled_time": "2026-12-11 06:45:25",
-        "mfe": 3.39,
-        "mae": 0.68
+        "mfe": 3.59,
+        "mae": 22.93
       }
     ],
-    "closed_trades": []
+    "closed_trades": [
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-11 03:01:19",
+        "created_ts": 1796958079,
+        "atr": 23.43,
+        "atr_source": "ATR14",
+        "atr_proxy": 47.64,
+        "adx": 25.6,
+        "rsi": 23.7,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "ASIA",
+        "direction": "SELL",
+        "entry": 3653.05,
+        "sl": 3688.19,
+        "tp": 3606.19,
+        "filled_ts": 1796959876,
+        "filled_time": "2026-12-11 03:31:16",
+        "mfe": 8.46,
+        "mae": 35.94,
+        "closed_ts": 1796975068,
+        "closed_time": "2026-12-11 07:44:28",
+        "outcome": "HIT_SL",
+        "pnl": -35.14
+      }
+    ]
   },
   "counters": {
     "hours_scanned": 809,
