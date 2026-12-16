@@ -23,7 +23,7 @@
       "filled_ts": 1797446658,
       "filled_time": "2026-12-16 18:44:18",
       "mfe": 0.0,
-      "mae": 19.73
+      "mae": 23.22
     },
     "closed_trades": [
       {
@@ -85,28 +85,6 @@
       {
         "status": "ACTIVE",
         "pending_hours": 0,
-        "time": "2026-12-16 16:01:16",
-        "created_ts": 1797436876,
-        "atr": 16.77,
-        "atr_source": "ATR14",
-        "atr_proxy": 25.59,
-        "adx": 36.4,
-        "rsi": 25.2,
-        "regime": "TREND_DOWN",
-        "with_trend": true,
-        "session": "NY",
-        "direction": "SELL",
-        "entry": 3623.59,
-        "sl": 3648.75,
-        "tp": 3590.05,
-        "filled_ts": 1797437178,
-        "filled_time": "2026-12-16 16:06:18",
-        "mfe": 8.87,
-        "mae": 23.4
-      },
-      {
-        "status": "ACTIVE",
-        "pending_hours": 0,
         "time": "2026-12-16 19:01:19",
         "created_ts": 1797447679,
         "atr": 16.54,
@@ -124,7 +102,7 @@
         "filled_ts": 1797448228,
         "filled_time": "2026-12-16 19:10:28",
         "mfe": 0.0,
-        "mae": 4.43
+        "mae": 7.92
       },
       {
         "status": "PENDING",
@@ -197,6 +175,32 @@
         "closed_time": "2026-12-16 16:24:19",
         "outcome": "HIT_TP",
         "pnl": 32.0
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-16 16:01:16",
+        "created_ts": 1797436876,
+        "atr": 16.77,
+        "atr_source": "ATR14",
+        "atr_proxy": 25.59,
+        "adx": 36.4,
+        "rsi": 25.2,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "NY",
+        "direction": "SELL",
+        "entry": 3623.59,
+        "sl": 3648.75,
+        "tp": 3590.05,
+        "filled_ts": 1797437178,
+        "filled_time": "2026-12-16 16:06:18",
+        "mfe": 8.87,
+        "mae": 26.89,
+        "closed_ts": 1797451460,
+        "closed_time": "2026-12-16 20:04:20",
+        "outcome": "HIT_SL",
+        "pnl": -25.16
       }
     ]
   },
