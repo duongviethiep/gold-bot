@@ -3,28 +3,7 @@
   "last_signal_slot": "2026-12-16 20",
   "last_summary_date": "2026-12-15",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-16 18:01:15",
-      "created_ts": 1797444075,
-      "atr": 15.99,
-      "atr_source": "ATR14",
-      "atr_proxy": 26.33,
-      "adx": 40.9,
-      "rsi": 28.6,
-      "regime": "TREND_DOWN",
-      "with_trend": true,
-      "session": "NY",
-      "direction": "SELL",
-      "entry": 3627.26,
-      "sl": 3651.24,
-      "tp": 3595.28,
-      "filled_ts": 1797446658,
-      "filled_time": "2026-12-16 18:44:18",
-      "mfe": 0.0,
-      "mae": 23.22
-    },
+    "current_trade": null,
     "closed_trades": [
       {
         "status": "CLOSED",
@@ -77,6 +56,32 @@
         "closed_time": "2026-12-16 16:24:19",
         "outcome": "HIT_TP",
         "pnl": 32.0
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-16 18:01:15",
+        "created_ts": 1797444075,
+        "atr": 15.99,
+        "atr_source": "ATR14",
+        "atr_proxy": 26.33,
+        "adx": 40.9,
+        "rsi": 28.6,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "NY",
+        "direction": "SELL",
+        "entry": 3627.26,
+        "sl": 3651.24,
+        "tp": 3595.28,
+        "filled_ts": 1797446658,
+        "filled_time": "2026-12-16 18:44:18",
+        "mfe": 0.0,
+        "mae": 24.75,
+        "closed_ts": 1797451543,
+        "closed_time": "2026-12-16 20:05:43",
+        "outcome": "HIT_SL",
+        "pnl": -23.98
       }
     ]
   },
@@ -102,7 +107,7 @@
         "filled_ts": 1797448228,
         "filled_time": "2026-12-16 19:10:28",
         "mfe": 0.0,
-        "mae": 7.92
+        "mae": 9.45
       },
       {
         "status": "PENDING",
