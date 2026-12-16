@@ -4,7 +4,7 @@
   "last_summary_date": "2026-12-15",
   "single_mode": {
     "current_trade": {
-      "status": "PENDING",
+      "status": "ACTIVE",
       "pending_hours": 0,
       "time": "2026-12-16 11:01:14",
       "created_ts": 1797418874,
@@ -19,7 +19,9 @@
       "direction": "SELL",
       "entry": 3655.89,
       "sl": 3678.24,
-      "tp": 3626.09
+      "tp": 3626.09,
+      "filled_ts": 1797420441,
+      "filled_time": "2026-12-16 11:27:21"
     },
     "closed_trades": []
   },
@@ -44,7 +46,7 @@
         "tp": 3641.88
       },
       {
-        "status": "PENDING",
+        "status": "ACTIVE",
         "pending_hours": 0,
         "time": "2026-12-16 11:01:14",
         "created_ts": 1797418874,
@@ -59,7 +61,9 @@
         "direction": "SELL",
         "entry": 3655.89,
         "sl": 3678.24,
-        "tp": 3626.09
+        "tp": 3626.09,
+        "filled_ts": 1797420441,
+        "filled_time": "2026-12-16 11:27:21"
       }
     ],
     "closed_trades": []
