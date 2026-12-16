@@ -3,34 +3,10 @@
   "last_signal_slot": "2026-12-16 13",
   "last_summary_date": "2026-12-15",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-16 11:01:14",
-      "created_ts": 1797418874,
-      "atr": 14.9,
-      "atr_source": "ATR14",
-      "atr_proxy": 19.55,
-      "adx": 25.1,
-      "rsi": 29.5,
-      "regime": "TREND_DOWN",
-      "with_trend": true,
-      "session": "LONDON",
-      "direction": "SELL",
-      "entry": 3655.89,
-      "sl": 3678.24,
-      "tp": 3626.09,
-      "filled_ts": 1797420441,
-      "filled_time": "2026-12-16 11:27:21",
-      "mfe": 2.19,
-      "mae": 4.69
-    },
-    "closed_trades": []
-  },
-  "multi_mode": {
-    "open_trades": [
+    "current_trade": null,
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-16 11:01:14",
         "created_ts": 1797418874,
@@ -48,11 +24,45 @@
         "tp": 3626.09,
         "filled_ts": 1797420441,
         "filled_time": "2026-12-16 11:27:21",
-        "mfe": 2.19,
-        "mae": 4.69
+        "mfe": 29.87,
+        "mae": 4.69,
+        "closed_ts": 1797427941,
+        "closed_time": "2026-12-16 13:32:21",
+        "outcome": "HIT_TP",
+        "pnl": 29.8
       }
-    ],
-    "closed_trades": []
+    ]
+  },
+  "multi_mode": {
+    "open_trades": [],
+    "closed_trades": [
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-16 11:01:14",
+        "created_ts": 1797418874,
+        "atr": 14.9,
+        "atr_source": "ATR14",
+        "atr_proxy": 19.55,
+        "adx": 25.1,
+        "rsi": 29.5,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "LONDON",
+        "direction": "SELL",
+        "entry": 3655.89,
+        "sl": 3678.24,
+        "tp": 3626.09,
+        "filled_ts": 1797420441,
+        "filled_time": "2026-12-16 11:27:21",
+        "mfe": 29.87,
+        "mae": 4.69,
+        "closed_ts": 1797427941,
+        "closed_time": "2026-12-16 13:32:21",
+        "outcome": "HIT_TP",
+        "pnl": 29.8
+      }
+    ]
   },
   "counters": {
     "hours_scanned": 888,
