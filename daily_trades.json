@@ -7,9 +7,10 @@
     "closed_trades": []
   },
   "multi_mode": {
-    "open_trades": [
+    "open_trades": [],
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-18 17:01:18",
         "created_ts": 1797613278,
@@ -28,10 +29,13 @@
         "filled_ts": 1797615809,
         "filled_time": "2026-12-18 17:43:29",
         "mfe": 5.99,
-        "mae": 6.64
+        "mae": 21.42,
+        "closed_ts": 1797810648,
+        "closed_time": "2026-12-20 23:50:48",
+        "outcome": "HIT_SL",
+        "pnl": -20.01
       }
-    ],
-    "closed_trades": []
+    ]
   },
   "counters": {
     "hours_scanned": 946,
