@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "last_signal_slot": "2026-12-23 11",
+  "last_signal_slot": "2026-12-23 12",
   "last_summary_date": "2026-12-22",
   "single_mode": {
     "current_trade": {
@@ -77,9 +77,9 @@
     "closed_trades": []
   },
   "counters": {
-    "hours_scanned": 1006,
+    "hours_scanned": 1007,
     "signals": 496,
-    "choppy_skips": 310,
+    "choppy_skips": 311,
     "counter_trend_skips": 200,
     "hedge_skipped": 10,
     "superseded": 0,
