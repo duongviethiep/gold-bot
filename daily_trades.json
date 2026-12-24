@@ -23,7 +23,7 @@
       "filled_ts": 1798100258,
       "filled_time": "2026-12-24 08:17:38",
       "mfe": 6.97,
-      "mae": 5.09
+      "mae": 8.37
     },
     "closed_trades": [
       {
@@ -76,10 +76,10 @@
         "filled_ts": 1798100258,
         "filled_time": "2026-12-24 08:17:38",
         "mfe": 6.97,
-        "mae": 5.09
+        "mae": 8.37
       },
       {
-        "status": "PENDING",
+        "status": "ACTIVE",
         "pending_hours": 0,
         "time": "2026-12-24 11:01:29",
         "created_ts": 1798110089,
@@ -94,7 +94,9 @@
         "direction": "BUY",
         "entry": 3643.6,
         "sl": 3625.93,
-        "tp": 3667.16
+        "tp": 3667.16,
+        "filled_ts": 1798113200,
+        "filled_time": "2026-12-24 11:53:20"
       }
     ],
     "closed_trades": [
