@@ -1,31 +1,37 @@
 {
   "date": "2026-12-25",
-  "last_signal_slot": "2026-12-27 23",
+  "last_signal_slot": "2026-12-28 00",
   "last_summary_date": "2026-12-25",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-24 15:01:19",
-      "created_ts": 1798124479,
-      "atr": 11.39,
-      "atr_source": "ATR14",
-      "atr_proxy": 14.2,
-      "adx": 20.6,
-      "rsi": 57.8,
-      "regime": "TREND_UP",
-      "with_trend": true,
-      "session": "OVERLAP",
-      "direction": "BUY",
-      "entry": 3637.64,
-      "sl": 3620.55,
-      "tp": 3660.42,
-      "filled_ts": 1798126763,
-      "filled_time": "2026-12-24 15:39:23",
-      "mfe": 3.46,
-      "mae": 13.91
-    },
-    "closed_trades": []
+    "current_trade": null,
+    "closed_trades": [
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-24 15:01:19",
+        "created_ts": 1798124479,
+        "atr": 11.39,
+        "atr_source": "ATR14",
+        "atr_proxy": 14.2,
+        "adx": 20.6,
+        "rsi": 57.8,
+        "regime": "TREND_UP",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "BUY",
+        "entry": 3637.64,
+        "sl": 3620.55,
+        "tp": 3660.42,
+        "filled_ts": 1798126763,
+        "filled_time": "2026-12-24 15:39:23",
+        "mfe": 3.46,
+        "mae": 18.69,
+        "closed_ts": 1798416079,
+        "closed_time": "2026-12-28 00:01:19",
+        "outcome": "HIT_SL",
+        "pnl": -17.09
+      }
+    ]
   },
   "multi_mode": {
     "open_trades": [
@@ -49,7 +55,7 @@
         "filled_ts": 1798122746,
         "filled_time": "2026-12-24 14:32:26",
         "mfe": 15.3,
-        "mae": 9.71
+        "mae": 14.49
       }
     ],
     "closed_trades": [
@@ -82,9 +88,9 @@
     ]
   },
   "counters": {
-    "hours_scanned": 1066,
+    "hours_scanned": 1067,
     "signals": 504,
-    "choppy_skips": 361,
+    "choppy_skips": 362,
     "counter_trend_skips": 201,
     "hedge_skipped": 10,
     "superseded": 0,
