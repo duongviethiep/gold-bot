@@ -22,7 +22,7 @@
       "tp": 3533.83,
       "filled_ts": 1798564773,
       "filled_time": "2026-12-29 17:19:33",
-      "mfe": 13.75,
+      "mfe": 17.45,
       "mae": 0.0
     },
     "closed_trades": [
@@ -57,24 +57,6 @@
   "multi_mode": {
     "open_trades": [
       {
-        "status": "PENDING",
-        "pending_hours": 3,
-        "time": "2026-12-29 16:01:16",
-        "created_ts": 1798560076,
-        "atr": 12.79,
-        "atr_source": "ATR14",
-        "atr_proxy": 15.88,
-        "adx": 21.4,
-        "rsi": 26.8,
-        "regime": "TREND_DOWN",
-        "with_trend": true,
-        "session": "NY",
-        "direction": "SELL",
-        "entry": 3568.05,
-        "sl": 3587.23,
-        "tp": 3542.47
-      },
-      {
         "status": "ACTIVE",
         "pending_hours": 0,
         "time": "2026-12-29 17:01:20",
@@ -93,7 +75,7 @@
         "tp": 3533.83,
         "filled_ts": 1798564773,
         "filled_time": "2026-12-29 17:19:33",
-        "mfe": 13.75,
+        "mfe": 17.45,
         "mae": 0.0
       },
       {
