@@ -1,25 +1,25 @@
 {
   "date": "2026-12-29",
-  "last_signal_slot": "2026-12-30 11",
+  "last_signal_slot": "2026-12-30 12",
   "last_summary_date": "2026-12-29",
   "single_mode": {
     "current_trade": {
       "status": "PENDING",
       "pending_hours": 0,
-      "time": "2026-12-30 11:01:18",
-      "created_ts": 1798628478,
-      "atr": 11.01,
+      "time": "2026-12-30 12:01:19",
+      "created_ts": 1798632079,
+      "atr": 11.28,
       "atr_source": "ATR14",
-      "atr_proxy": 8.0,
-      "adx": 32.5,
-      "rsi": 34.8,
+      "atr_proxy": 9.01,
+      "adx": 34.1,
+      "rsi": 29.1,
       "regime": "TREND_DOWN",
       "with_trend": true,
-      "session": "LONDON",
+      "session": "OVERLAP",
       "direction": "SELL",
-      "entry": 3549.51,
-      "sl": 3566.03,
-      "tp": 3527.49
+      "entry": 3537.79,
+      "sl": 3554.71,
+      "tp": 3515.23
     },
     "closed_trades": [
       {
@@ -80,7 +80,7 @@
     "open_trades": [
       {
         "status": "PENDING",
-        "pending_hours": 1,
+        "pending_hours": 2,
         "time": "2026-12-30 10:01:19",
         "created_ts": 1798624879,
         "atr": 11.32,
@@ -95,6 +95,24 @@
         "entry": 3553.16,
         "sl": 3570.14,
         "tp": 3530.52
+      },
+      {
+        "status": "PENDING",
+        "pending_hours": 0,
+        "time": "2026-12-30 12:01:19",
+        "created_ts": 1798632079,
+        "atr": 11.28,
+        "atr_source": "ATR14",
+        "atr_proxy": 9.01,
+        "adx": 34.1,
+        "rsi": 29.1,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "SELL",
+        "entry": 3537.79,
+        "sl": 3554.71,
+        "tp": 3515.23
       }
     ],
     "closed_trades": [
@@ -179,8 +197,8 @@
     ]
   },
   "counters": {
-    "hours_scanned": 1126,
-    "signals": 533,
+    "hours_scanned": 1127,
+    "signals": 534,
     "choppy_skips": 385,
     "counter_trend_skips": 208,
     "hedge_skipped": 10,
