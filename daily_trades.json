@@ -3,34 +3,10 @@
   "last_signal_slot": "2026-12-30 01",
   "last_summary_date": "2026-12-29",
   "single_mode": {
-    "current_trade": {
-      "status": "ACTIVE",
-      "pending_hours": 0,
-      "time": "2026-12-29 17:01:20",
-      "created_ts": 1798563680,
-      "atr": 12.88,
-      "atr_source": "ATR14",
-      "atr_proxy": 19.49,
-      "adx": 23.4,
-      "rsi": 25.0,
-      "regime": "TREND_DOWN",
-      "with_trend": true,
-      "session": "NY",
-      "direction": "SELL",
-      "entry": 3559.59,
-      "sl": 3578.91,
-      "tp": 3533.83,
-      "filled_ts": 1798564773,
-      "filled_time": "2026-12-29 17:19:33",
-      "mfe": 20.42,
-      "mae": 0.0
-    },
-    "closed_trades": []
-  },
-  "multi_mode": {
-    "open_trades": [
+    "current_trade": null,
+    "closed_trades": [
       {
-        "status": "ACTIVE",
+        "status": "CLOSED",
         "pending_hours": 0,
         "time": "2026-12-29 17:01:20",
         "created_ts": 1798563680,
@@ -48,9 +24,17 @@
         "tp": 3533.83,
         "filled_ts": 1798564773,
         "filled_time": "2026-12-29 17:19:33",
-        "mfe": 20.42,
-        "mae": 0.0
-      },
+        "mfe": 29.22,
+        "mae": 0.0,
+        "closed_ts": 1798592839,
+        "closed_time": "2026-12-30 01:07:19",
+        "outcome": "HIT_TP",
+        "pnl": 25.76
+      }
+    ]
+  },
+  "multi_mode": {
+    "open_trades": [
       {
         "status": "ACTIVE",
         "pending_hours": 1,
@@ -70,11 +54,38 @@
         "tp": 3528.52,
         "filled_ts": 1798592126,
         "filled_time": "2026-12-30 00:55:26",
-        "mfe": 5.95,
+        "mfe": 20.97,
         "mae": 0.0
       }
     ],
-    "closed_trades": []
+    "closed_trades": [
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-29 17:01:20",
+        "created_ts": 1798563680,
+        "atr": 12.88,
+        "atr_source": "ATR14",
+        "atr_proxy": 19.49,
+        "adx": 23.4,
+        "rsi": 25.0,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "NY",
+        "direction": "SELL",
+        "entry": 3559.59,
+        "sl": 3578.91,
+        "tp": 3533.83,
+        "filled_ts": 1798564773,
+        "filled_time": "2026-12-29 17:19:33",
+        "mfe": 29.22,
+        "mae": 0.0,
+        "closed_ts": 1798592839,
+        "closed_time": "2026-12-30 01:07:19",
+        "outcome": "HIT_TP",
+        "pnl": 25.76
+      }
+    ]
   },
   "counters": {
     "hours_scanned": 1116,
