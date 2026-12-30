@@ -23,7 +23,7 @@
       "filled_ts": 1798632455,
       "filled_time": "2026-12-30 12:07:35",
       "mfe": 16.37,
-      "mae": 5.95
+      "mae": 10.51
     },
     "closed_trades": [
       {
@@ -102,32 +102,10 @@
         "filled_ts": 1798632455,
         "filled_time": "2026-12-30 12:07:35",
         "mfe": 16.37,
-        "mae": 5.95
+        "mae": 10.51
       },
       {
         "status": "ACTIVE",
-        "pending_hours": 0,
-        "time": "2026-12-30 13:01:19",
-        "created_ts": 1798635679,
-        "atr": 11.32,
-        "atr_source": "ATR14",
-        "atr_proxy": 10.73,
-        "adx": 35.5,
-        "rsi": 26.4,
-        "regime": "TREND_DOWN",
-        "with_trend": true,
-        "session": "OVERLAP",
-        "direction": "SELL",
-        "entry": 3530.77,
-        "sl": 3547.75,
-        "tp": 3508.13,
-        "filled_ts": 1798638333,
-        "filled_time": "2026-12-30 13:45:33",
-        "mfe": 0.0,
-        "mae": 12.97
-      },
-      {
-        "status": "PENDING",
         "pending_hours": 0,
         "time": "2026-12-30 14:01:34",
         "created_ts": 1798639294,
@@ -142,7 +120,9 @@
         "direction": "SELL",
         "entry": 3548.07,
         "sl": 3566.15,
-        "tp": 3523.97
+        "tp": 3523.97,
+        "filled_ts": 1798640079,
+        "filled_time": "2026-12-30 14:14:39"
       }
     ],
     "closed_trades": [
@@ -223,6 +203,32 @@
         "closed_time": "2026-12-30 11:30:38",
         "outcome": "HIT_TP",
         "pnl": 23.22
+      },
+      {
+        "status": "CLOSED",
+        "pending_hours": 0,
+        "time": "2026-12-30 13:01:19",
+        "created_ts": 1798635679,
+        "atr": 11.32,
+        "atr_source": "ATR14",
+        "atr_proxy": 10.73,
+        "adx": 35.5,
+        "rsi": 26.4,
+        "regime": "TREND_DOWN",
+        "with_trend": true,
+        "session": "OVERLAP",
+        "direction": "SELL",
+        "entry": 3530.77,
+        "sl": 3547.75,
+        "tp": 3508.13,
+        "filled_ts": 1798638333,
+        "filled_time": "2026-12-30 13:45:33",
+        "mfe": 0.0,
+        "mae": 17.53,
+        "closed_ts": 1798640079,
+        "closed_time": "2026-12-30 14:14:39",
+        "outcome": "HIT_SL",
+        "pnl": -16.98
       }
     ]
   },
