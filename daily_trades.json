@@ -52,7 +52,7 @@
         "mae": 0.0
       },
       {
-        "status": "PENDING",
+        "status": "ACTIVE",
         "pending_hours": 1,
         "time": "2026-12-29 23:01:43",
         "created_ts": 1798585303,
@@ -67,7 +67,9 @@
         "direction": "SELL",
         "entry": 3551.34,
         "sl": 3568.46,
-        "tp": 3528.52
+        "tp": 3528.52,
+        "filled_ts": 1798592126,
+        "filled_time": "2026-12-30 00:55:26"
       }
     ],
     "closed_trades": []
